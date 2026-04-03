@@ -29,4 +29,4 @@ This project is a Python implementation of the classic FLAMES game, which predic
 
 ## ▶️ How to Run
 ```bash
-python filename.py
+python FLAMES.py
